@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Page Web App</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="components/css/header.css">
+    <link rel="stylesheet" href="components/css/navigation.css">
+    <link rel="stylesheet" href="components/css/footer.css">
+    <link rel="stylesheet" href="components/css/project-card.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header Component -->
+        <header id="header"></header>
+        
+        <!-- Navigation Component -->
+        <nav id="navigation"></nav>
+        
+        <!-- Main Content Area -->
+        <main id="main-content">
+            <!-- Dynamic content will be loaded here -->
+        </main>
+        
+        <!-- Footer Component -->
+        <footer id="footer"></footer>
+    </div>
+
+    <!-- Load utilities first -->
+    <script src="js/utils/dom.js"></script>
+    
+    <!-- Load core modules -->
+    <script src="js/state.js"></script>
+    <script src="js/router.js"></script>
+    
+    <!-- Load components -->
+    <script src="components/js/header.js"></script>
+    <script src="components/js/navigation.js"></script>
+    <script src="components/js/footer.js"></script>
+    <script src="components/js/project-card.js"></script>
+    
+    <!-- Load page scripts -->
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/about.js"></script>
+    <script src="js/pages/services.js"></script>
+    <script src="js/pages/services/web-development.js"></script>
+    <script src="js/pages/services/mobile-development.js"></script>
+    <script src="js/pages/project-detail.js"></script>
+    
+    <!-- Initialize app -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<div class="project-card" data-project-id="{{PROJECT_ID}}">
+    <div class="project-icon">{{PROJECT_IMAGE}}</div>
+    <div class="project-content">
+        <h3>{{PROJECT_TITLE}}</h3>
+        <p class="project-description">{{PROJECT_DESCRIPTION}}</p>
+        <div class="project-meta">
+            <span class="project-category">{{PROJECT_CATEGORY}}</span>
+            <span class="project-status status-{{PROJECT_STATUS_CLASS}}">{{PROJECT_STATUS}}</span>
+        </div>
+        <div class="project-tech">
+            {{PROJECT_TECHNOLOGIES}}
+        </div>
+        <button class="btn view-project-btn" data-route="/project/{{PROJECT_ID}}">View Project</button>
+    </div>
+</div>
